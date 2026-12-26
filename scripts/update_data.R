@@ -8,7 +8,7 @@ pacman::p_load(wehoop, dplyr, jsonlite, lubridate, janitor)
 # We use tryCatch to ensure the website doesn't crash if ESPN is down
 tryCatch({
   print("Fetching data from wehoop...")
-  df <- wehoop::load_wbb_player_box(seasons = 2027) %>% 
+  df <- wehoop::load_wbb_player_box(seasons = wehoop::most_recent_wbb_season()) %>%
     janitor::clean_names() # Standardizes names to snake_case (e.g., 'Points' -> 'points')
 
   # CRITICAL CHECK: Ensure data exists
