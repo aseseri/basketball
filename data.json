@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "updated_at": "2026-12-27 19:27:46.77506",
-    "latest_game_date": "2026-12-23"
+    "updated_at": "2026-12-29 00:05:12.745151",
+    "latest_game_date": "2026-12-27"
   },
   "season_leaders": [
     {
@@ -122,15 +122,6 @@
       "total_pts": 299
     },
     {
-      "athlete_display_name": "Mikaylah Williams",
-      "team_short_display_name": "LSU",
-      "games_played": 14,
-      "ppg": 21.2,
-      "rpg": 5.1,
-      "apg": 4.8,
-      "total_pts": 297
-    },
-    {
       "athlete_display_name": "Liv McGill",
       "team_short_display_name": "Oklahoma St",
       "games_played": 12,
@@ -147,6 +138,15 @@
       "rpg": 8.8,
       "apg": 1.2,
       "total_pts": 249
+    },
+    {
+      "athlete_display_name": "Mikaylah Williams",
+      "team_short_display_name": "LSU",
+      "games_played": 15,
+      "ppg": 20.7,
+      "rpg": 4.9,
+      "apg": 4.7,
+      "total_pts": 310
     },
     {
       "athlete_display_name": "Kaylene Smikle",
@@ -457,84 +457,84 @@
   ],
   "daily_leaders": [
     {
-      "athlete_display_name": "Sarah Strong",
-      "team_short_display_name": "UConn",
-      "points": 41,
-      "rebounds": 11,
-      "assists": 8,
-      "game_date": "2026-12-23"
-    },
-    {
-      "athlete_display_name": "Jasmine Bascoe",
-      "team_short_display_name": "Villanova",
-      "points": 26,
-      "rebounds": 6,
+      "athlete_display_name": "Jaida Civil",
+      "team_short_display_name": "Ole Miss",
+      "points": 17,
+      "rebounds": 7,
       "assists": 5,
-      "game_date": "2026-12-23"
+      "game_date": "2026-12-27"
     },
     {
-      "athlete_display_name": "Lucile Jerome",
-      "team_short_display_name": "Xavier",
-      "points": 26,
-      "rebounds": 1,
-      "assists": 6,
-      "game_date": "2026-12-23"
-    },
-    {
-      "athlete_display_name": "Jovana Popovic",
-      "team_short_display_name": "UConn",
-      "points": 25,
-      "rebounds": 4,
-      "assists": 7,
-      "game_date": "2026-12-23"
-    },
-    {
-      "athlete_display_name": "Gwendlyn McGrew",
-      "team_short_display_name": "Incarnate Word",
-      "points": 25,
-      "rebounds": 11,
-      "assists": 2,
-      "game_date": "2026-12-23"
-    },
-    {
-      "athlete_display_name": "Zahra King",
-      "team_short_display_name": "SMU",
-      "points": 25,
+      "athlete_display_name": "Doneelah Washington",
+      "team_short_display_name": "Ole Miss",
+      "points": 16,
       "rebounds": 4,
       "assists": 0,
-      "game_date": "2026-12-23"
+      "game_date": "2026-12-27"
     },
     {
-      "athlete_display_name": "Theresa Hagans Jr.",
-      "team_short_display_name": "SMU",
-      "points": 22,
-      "rebounds": 2,
+      "athlete_display_name": "MiLaysia Fulwiley",
+      "team_short_display_name": "LSU",
+      "points": 15,
+      "rebounds": 1,
       "assists": 1,
-      "game_date": "2026-12-23"
+      "game_date": "2026-12-27"
     },
     {
-      "athlete_display_name": "Kejia Ran",
-      "team_short_display_name": "Xavier",
-      "points": 21,
-      "rebounds": 6,
+      "athlete_display_name": "Chloe Larry",
+      "team_short_display_name": "LSU",
+      "points": 15,
+      "rebounds": 1,
       "assists": 1,
-      "game_date": "2026-12-23"
+      "game_date": "2026-12-27"
     },
     {
-      "athlete_display_name": "Princess Moody",
-      "team_short_display_name": "Providence",
-      "points": 21,
-      "rebounds": 6,
+      "athlete_display_name": "Anna Minaeva",
+      "team_short_display_name": "LSU",
+      "points": 14,
+      "rebounds": 3,
       "assists": 3,
-      "game_date": "2026-12-23"
+      "game_date": "2026-12-27"
     },
     {
-      "athlete_display_name": "Khia Miller",
-      "team_short_display_name": "Georgetown",
-      "points": 19,
+      "athlete_display_name": "Mikaylah Williams",
+      "team_short_display_name": "LSU",
+      "points": 13,
       "rebounds": 2,
       "assists": 4,
-      "game_date": "2026-12-23"
+      "game_date": "2026-12-27"
+    },
+    {
+      "athlete_display_name": "Jade Tillman",
+      "team_short_display_name": "Ole Miss",
+      "points": 13,
+      "rebounds": 5,
+      "assists": 2,
+      "game_date": "2026-12-27"
+    },
+    {
+      "athlete_display_name": "Talaysia Cooper",
+      "team_short_display_name": "Ole Miss",
+      "points": 13,
+      "rebounds": 2,
+      "assists": 5,
+      "game_date": "2026-12-27"
+    },
+    {
+      "athlete_display_name": "Jada Morgan",
+      "team_short_display_name": "Alcorn St",
+      "points": 12,
+      "rebounds": 4,
+      "assists": 0,
+      "game_date": "2026-12-27"
+    },
+    {
+      "athlete_display_name": "ZaKiyah Johnson",
+      "team_short_display_name": "LSU",
+      "points": 12,
+      "rebounds": 3,
+      "assists": 0,
+      "game_date": "2026-12-27"
     }
   ]
 }
