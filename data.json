@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "updated_at": "2026-12-29 21:45:28.98435",
-    "latest_game_date": "2026-12-28"
+    "updated_at": "2026-12-30 23:52:48.768099",
+    "latest_game_date": "2026-12-29"
   },
   "season_leaders": [
     {
@@ -14,6 +14,15 @@
       "total_pts": 384
     },
     {
+      "athlete_display_name": "Jaloni Cambridge",
+      "team_short_display_name": "Ohio State",
+      "games_played": 15,
+      "ppg": 24.6,
+      "rpg": 5.9,
+      "apg": 4.9,
+      "total_pts": 369
+    },
+    {
       "athlete_display_name": "Gigi Gamble",
       "team_short_display_name": "Monmouth",
       "games_played": 13,
@@ -23,15 +32,6 @@
       "total_pts": 315
     },
     {
-      "athlete_display_name": "Jaloni Cambridge",
-      "team_short_display_name": "Ohio State",
-      "games_played": 14,
-      "ppg": 24.1,
-      "rpg": 5.9,
-      "apg": 5.1,
-      "total_pts": 338
-    },
-    {
       "athlete_display_name": "Lena Girardi",
       "team_short_display_name": "Utah",
       "games_played": 13,
@@ -39,15 +39,6 @@
       "rpg": 5.2,
       "apg": 1.6,
       "total_pts": 309
-    },
-    {
-      "athlete_display_name": "JuJu Watkins",
-      "team_short_display_name": "USC",
-      "games_played": 14,
-      "ppg": 23.3,
-      "rpg": 9.1,
-      "apg": 4.2,
-      "total_pts": 326
     },
     {
       "athlete_display_name": "Sarah Strong",
@@ -70,11 +61,11 @@
     {
       "athlete_display_name": "Mia Pauldo",
       "team_short_display_name": "Rutgers",
-      "games_played": 15,
+      "games_played": 16,
       "ppg": 22.7,
-      "rpg": 3.9,
-      "apg": 4.9,
-      "total_pts": 341
+      "rpg": 3.8,
+      "apg": 4.7,
+      "total_pts": 363
     },
     {
       "athlete_display_name": "Kiyomi McMiller",
@@ -88,11 +79,20 @@
     {
       "athlete_display_name": "Halli Poock",
       "team_short_display_name": "Murray St",
-      "games_played": 14,
-      "ppg": 22.1,
-      "rpg": 1.8,
+      "games_played": 15,
+      "ppg": 22.5,
+      "rpg": 1.9,
       "apg": 3.9,
-      "total_pts": 309
+      "total_pts": 337
+    },
+    {
+      "athlete_display_name": "JuJu Watkins",
+      "team_short_display_name": "USC",
+      "games_played": 15,
+      "ppg": 22.2,
+      "rpg": 9.1,
+      "apg": 3.9,
+      "total_pts": 333
     },
     {
       "athlete_display_name": "Jasmine Bascoe",
@@ -185,15 +185,6 @@
       "total_pts": 240
     },
     {
-      "athlete_display_name": "Katie Fiso",
-      "team_short_display_name": "Oregon",
-      "games_played": 15,
-      "ppg": 19.7,
-      "rpg": 4.3,
-      "apg": 5.5,
-      "total_pts": 295
-    },
-    {
       "athlete_display_name": "Lucile Jerome",
       "team_short_display_name": "Xavier",
       "games_played": 14,
@@ -221,6 +212,15 @@
       "total_pts": 271
     },
     {
+      "athlete_display_name": "Olivia Olson",
+      "team_short_display_name": "Michigan",
+      "games_played": 13,
+      "ppg": 19.4,
+      "rpg": 5.8,
+      "apg": 3.9,
+      "total_pts": 252
+    },
+    {
       "athlete_display_name": "Tyonna Bailey",
       "team_short_display_name": "Saint Louis",
       "games_played": 14,
@@ -239,13 +239,13 @@
       "total_pts": 175
     },
     {
-      "athlete_display_name": "Olivia Olson",
-      "team_short_display_name": "Michigan",
-      "games_played": 12,
-      "ppg": 19.2,
-      "rpg": 5.7,
-      "apg": 4.2,
-      "total_pts": 231
+      "athlete_display_name": "Kennedy Blair",
+      "team_short_display_name": "Michigan St",
+      "games_played": 14,
+      "ppg": 19.3,
+      "rpg": 6.9,
+      "apg": 6.6,
+      "total_pts": 270
     },
     {
       "athlete_display_name": "Destiny Agubata",
@@ -266,6 +266,15 @@
       "total_pts": 267
     },
     {
+      "athlete_display_name": "Hannah Wickstrom",
+      "team_short_display_name": "Purdue",
+      "games_played": 14,
+      "ppg": 19.1,
+      "rpg": 6.8,
+      "apg": 3.1,
+      "total_pts": 268
+    },
+    {
       "athlete_display_name": "Zoe Brooks",
       "team_short_display_name": "NC State",
       "games_played": 11,
@@ -273,15 +282,6 @@
       "rpg": 3.3,
       "apg": 4.3,
       "total_pts": 210
-    },
-    {
-      "athlete_display_name": "Hannah Wickstrom",
-      "team_short_display_name": "Purdue",
-      "games_played": 13,
-      "ppg": 19,
-      "rpg": 6.7,
-      "apg": 3,
-      "total_pts": 247
     },
     {
       "athlete_display_name": "Kate Harpring",
@@ -320,6 +320,15 @@
       "total_pts": 246
     },
     {
+      "athlete_display_name": "Alyssa Ervin",
+      "team_short_display_name": "Furman",
+      "games_played": 16,
+      "ppg": 18.8,
+      "rpg": 4.2,
+      "apg": 1.5,
+      "total_pts": 301
+    },
+    {
       "athlete_display_name": "Britiya Curtis",
       "team_short_display_name": "Nicholls",
       "games_played": 9,
@@ -338,22 +347,13 @@
       "total_pts": 282
     },
     {
-      "athlete_display_name": "Alyssa Ervin",
-      "team_short_display_name": "Furman",
-      "games_played": 15,
-      "ppg": 18.7,
+      "athlete_display_name": "Katie Fiso",
+      "team_short_display_name": "Oregon",
+      "games_played": 16,
+      "ppg": 18.8,
       "rpg": 4.1,
-      "apg": 1.5,
-      "total_pts": 280
-    },
-    {
-      "athlete_display_name": "Kennedy Blair",
-      "team_short_display_name": "Michigan St",
-      "games_played": 13,
-      "ppg": 18.7,
-      "rpg": 6.9,
-      "apg": 6.9,
-      "total_pts": 243
+      "apg": 5.4,
+      "total_pts": 300
     },
     {
       "athlete_display_name": "Lily Carmody",
@@ -401,13 +401,13 @@
       "total_pts": 239
     },
     {
-      "athlete_display_name": "Britt Prince",
-      "team_short_display_name": "Nebraska",
-      "games_played": 12,
-      "ppg": 18.3,
-      "rpg": 4.2,
-      "apg": 3.4,
-      "total_pts": 220
+      "athlete_display_name": "Saniyah Hall",
+      "team_short_display_name": "USC",
+      "games_played": 15,
+      "ppg": 18.4,
+      "rpg": 6.3,
+      "apg": 2.7,
+      "total_pts": 276
     },
     {
       "athlete_display_name": "Cristina Jones",
@@ -446,95 +446,95 @@
       "total_pts": 220
     },
     {
-      "athlete_display_name": "Saniyah Hall",
-      "team_short_display_name": "USC",
+      "athlete_display_name": "Kailyn Gilbert",
+      "team_short_display_name": "Texas A&M",
       "games_played": 14,
-      "ppg": 18.3,
-      "rpg": 6.4,
-      "apg": 2.8,
-      "total_pts": 256
+      "ppg": 18.2,
+      "rpg": 7.2,
+      "apg": 4.9,
+      "total_pts": 255
     }
   ],
   "daily_leaders": [
     {
-      "athlete_display_name": "Gigi Gamble",
-      "team_short_display_name": "Monmouth",
-      "points": 44,
-      "rebounds": 2,
-      "assists": 0,
-      "game_date": "2026-12-28"
+      "athlete_display_name": "Sayvia Sellers",
+      "team_short_display_name": "Washington",
+      "points": 35,
+      "rebounds": 7,
+      "assists": 7,
+      "game_date": "2026-12-29"
     },
     {
-      "athlete_display_name": "Taryn Barbot",
-      "team_short_display_name": "Pitt",
-      "points": 37,
+      "athlete_display_name": "Jaloni Cambridge",
+      "team_short_display_name": "Ohio State",
+      "points": 31,
       "rebounds": 5,
-      "assists": 2,
-      "game_date": "2026-12-28"
-    },
-    {
-      "athlete_display_name": "Hannah Hidalgo",
-      "team_short_display_name": "Notre Dame",
-      "points": 28,
-      "rebounds": 5,
-      "assists": 4,
-      "game_date": "2026-12-28"
-    },
-    {
-      "athlete_display_name": "Mikayla Blakes",
-      "team_short_display_name": "Vanderbilt",
-      "points": 28,
-      "rebounds": 4,
       "assists": 3,
-      "game_date": "2026-12-28"
+      "game_date": "2026-12-29"
     },
     {
-      "athlete_display_name": "Me'Arah O'Neal",
-      "team_short_display_name": "Kentucky",
-      "points": 27,
-      "rebounds": 2,
-      "assists": 0,
-      "game_date": "2026-12-28"
-    },
-    {
-      "athlete_display_name": "Leah Macy",
-      "team_short_display_name": "Notre Dame",
-      "points": 26,
-      "rebounds": 15,
-      "assists": 4,
-      "game_date": "2026-12-28"
-    },
-    {
-      "athlete_display_name": "Ava Raymond",
-      "team_short_display_name": "UT Arlington",
-      "points": 25,
-      "rebounds": 6,
+      "athlete_display_name": "Natalie Potts",
+      "team_short_display_name": "Nebraska",
+      "points": 29,
+      "rebounds": 14,
       "assists": 1,
-      "game_date": "2026-12-28"
+      "game_date": "2026-12-29"
     },
     {
-      "athlete_display_name": "Amelia Hobson",
-      "team_short_display_name": "FGCU",
-      "points": 24,
-      "rebounds": 9,
-      "assists": 4,
-      "game_date": "2026-12-28"
+      "athlete_display_name": "Kyara Champagne",
+      "team_short_display_name": "Chicago St",
+      "points": 29,
+      "rebounds": 1,
+      "assists": 2,
+      "game_date": "2026-12-29"
     },
     {
-      "athlete_display_name": "Cali Smallwood",
-      "team_short_display_name": "Mississippi St",
-      "points": 23,
+      "athlete_display_name": "Halli Poock",
+      "team_short_display_name": "Murray St",
+      "points": 28,
+      "rebounds": 3,
+      "assists": 3,
+      "game_date": "2026-12-29"
+    },
+    {
+      "athlete_display_name": "Kennedy Blair",
+      "team_short_display_name": "Michigan St",
+      "points": 27,
+      "rebounds": 6,
+      "assists": 2,
+      "game_date": "2026-12-29"
+    },
+    {
+      "athlete_display_name": "Chloe Vasquez",
+      "team_short_display_name": "Iona",
+      "points": 26,
       "rebounds": 1,
       "assists": 1,
-      "game_date": "2026-12-28"
+      "game_date": "2026-12-29"
     },
     {
-      "athlete_display_name": "Kailah Correa",
-      "team_short_display_name": "Monmouth",
-      "points": 23,
+      "athlete_display_name": "Vanessa Wimberly",
+      "team_short_display_name": "Alabama A&M",
+      "points": 26,
       "rebounds": 4,
-      "assists": 3,
-      "game_date": "2026-12-28"
+      "assists": 5,
+      "game_date": "2026-12-29"
+    },
+    {
+      "athlete_display_name": "Jessie Lyle",
+      "team_short_display_name": "Arkansas Tech",
+      "points": 26,
+      "rebounds": 3,
+      "assists": 2,
+      "game_date": "2026-12-29"
+    },
+    {
+      "athlete_display_name": "Meghan Andersen",
+      "team_short_display_name": "Fairfield",
+      "points": 25,
+      "rebounds": 2,
+      "assists": 0,
+      "game_date": "2026-12-29"
     }
   ]
 }
